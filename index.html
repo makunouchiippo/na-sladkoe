@@ -1,3 +1,5 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>НА СЛАДКОЕ.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,6 +79,10 @@ h3{font-family:var(--logo);font-weight:900;font-size:30px;line-height:.95;text-t
 .sizes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
 .size{border:1.5px solid var(--ink);border-radius:14px;padding:16px 18px}
 .size p{font-size:15px;margin-top:4px}
+.sizes{grid-template-columns:repeat(3,1fr)}
+.size .sp{display:block;font-family:var(--logo);font-weight:900;font-size:34px;line-height:1;color:var(--ink);margin-top:6px}
+@media (max-width:860px){.sizes{grid-template-columns:1fr}}
+[hidden]{display:none!important}
 
 /* flavours */
 @media(min-width:761px){.grid3.two{grid-template-columns:repeat(2,1fr)}.grid3.two .ph{aspect-ratio:16/9}}
@@ -202,21 +208,6 @@ footer small{display:block;color:var(--mut);margin-top:12px;font-size:14px}
 @media (max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:18px;margin:0}.lb .pv{left:calc(50% - 60px)}.lb .nx{right:calc(50% - 60px)}.lb figure img{max-height:72vh}}
 body.lbo{overflow:hidden}
 
-/* callback */
-.contacts{grid-template-columns:1.1fr 1fr;align-items:start}
-@media (max-width:860px){.contacts{grid-template-columns:1fr}}
-.cb h3{font-size:30px;margin:0 0 6px;line-height:1}
-.cb .cbsub{font-size:14px;color:var(--mut);margin-bottom:14px}
-.cb label{display:block;margin-bottom:10px}
-.cb label span{display:block;font-family:var(--osw);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
-.cb input[type=text],.cb input[type=tel]{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink)}
-.cb input:focus{outline:none;border-color:var(--pink)}
-.cb .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.cb button.btn{width:100%;margin-top:6px;text-align:center}
-.cb button.btn[disabled]{opacity:.6;cursor:wait}
-.cb .msg{margin-top:10px;font-size:14px;min-height:20px}
-.cb .msg.ok{color:#1c7a4a}.cb .msg.err{color:#b3261e}
-.cb small{display:block;margin-top:8px;font-size:12px;color:var(--mut)}
 
 .promo{margin:0 -16px;background:var(--plaque);color:var(--plink);text-align:center;font-family:var(--osw);font-weight:600;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:9px 16px;line-height:1.35}
 .promo b{font-weight:600;color:var(--ink)}
@@ -241,10 +232,6 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
 .lg .doc ul{padding-left:20px;margin:4px 0}.lg .doc li{margin:3px 0}
 .lg .doc .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:var(--bg2);font-size:24px;line-height:1;display:flex;align-items:center;justify-content:center}
 .lg .doc .x:hover{background:var(--plaque)}
-.cb .agree{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-size:13px;line-height:1.4;color:var(--mut)}
-.cb label.agree span{font-family:Inter,system-ui,sans-serif;font-size:13px;letter-spacing:0;text-transform:none;line-height:1.45;margin:0;display:inline}
-.cb .agree input{width:18px;height:18px;margin-top:1px;flex:none;accent-color:var(--pink)}
-.cb .agree button{text-decoration:underline;text-underline-offset:2px;color:var(--ink);font-size:inherit;padding:0}
 @media(max-width:860px){.offer{flex-direction:column;align-items:flex-start;gap:8px;padding:20px}.offer .pc{font-size:56px}.lg .doc{padding:26px 20px 30px}.lg .doc h2{font-size:30px}}
 </style>
 
@@ -298,8 +285,9 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
     <div class="fact"><span class="lbl">Получение</span><p>самовывоз: м. Варшавская / м. Чертановская или доставка</p></div>
   </div>
   <div class="sizes">
-    <div class="size"><span class="lbl">Бенто</span><p>Маленький торт на 2–3 человека, примерно 500 г</p></div>
-    <div class="size"><span class="lbl">Торт</span><p>От 1,5 кг&nbsp;– любой размер под количество гостей</p></div>
+    <div class="size"><span class="lbl">Бенто S</span><b class="sp">2200 ₽</b><p>≈500 г, Ø10 см, на 2–3 человека. Премиум-начинка&nbsp;– 2600&nbsp;₽</p></div>
+    <div class="size"><span class="lbl">Бенто M</span><b class="sp">2700 ₽</b><p>≈800 г, Ø12 см, на 4–5 человек. Премиум-начинка&nbsp;– 3200&nbsp;₽</p></div>
+    <div class="size"><span class="lbl">Торт</span><b class="sp">от 3000 ₽</b><p>От 1,5 кг&nbsp;– любой размер под количество гостей</p></div>
   </div>
 </section>
 
@@ -357,11 +345,19 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
       <h3>Сколько выйдет</h3>
       <div class="row"><span class="lbl">Начинка</span>
         <div class="chips" id="cFill">
-          <button data-v="2000" aria-pressed="true">Классика</button>
-          <button data-v="2600" aria-pressed="false">Премиум</button>
+          <button data-v="2000" data-s="2200" data-l="2700" aria-pressed="true">Классика</button>
+          <button data-v="2600" data-s="2600" data-l="3200" aria-pressed="false">Премиум</button>
         </div>
       </div>
-      <div class="row"><span class="lbl">Вес торта</span>
+      <div class="row"><span class="lbl">Размер</span>
+        <div class="chips" id="cSize">
+          <button data-v="s" aria-pressed="false">Бенто S · 500 г</button>
+          <button data-v="l" aria-pressed="false">Бенто M · 800 г</button>
+          <button data-v="cake" aria-pressed="true">Торт от 1,5 кг</button>
+        </div>
+        <div class="w" id="cBento" hidden style="margin-top:8px"><b id="cBw"></b><span id="cBg"></span></div>
+      </div>
+      <div class="row" id="cWrow"><span class="lbl">Вес торта</span>
         <input type="range" id="cW" min="1.5" max="5" step="0.5" value="2" aria-label="Вес торта, кг">
         <div class="w"><b id="cWv">2 кг</b><span id="cG">на 10–13 гостей</span></div>
       </div>
@@ -407,6 +403,9 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
 <section id="works">
   <div class="head"><div><span class="eyebrow">следующий&nbsp;– твой</span><h2>Уже делали</h2></div></div>
   <div class="works">
+    <img loading="lazy" src="w11.jpg" alt="Бенто-торт «Терпи! Ты сам меня выбрал» с красными сердечками">
+    <img loading="lazy" src="w12.jpg" alt="Медовик с медовыми сотами, ромашками и свечами">
+    <img loading="lazy" src="w13.jpg" alt="Зелёный торт с кошачьими лапками и кремовыми цветами">
     <img loading="lazy" src="w1.jpg" alt="Торт Ferrari">
     <img loading="lazy" src="w7.jpg" alt="Шоколадный торт с цифрой 48">
     <img loading="lazy" src="w3.jpg" alt="Морской торт">
@@ -431,17 +430,6 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
         <button class="btn ghost" id="copy">Скопировать номер</button>
       </div>
     </div>
-    <form class="cc cb" id="cb" novalidate>
-      <h3>Обратный звонок</h3>
-      <div class="cbsub">Оставь имя и номер, перезвоню и всё обсудим</div>
-      <label><span>Имя</span><input type="text" name="name" autocomplete="given-name" maxlength="60" required></label>
-      <label><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 ___ ___-__-__" maxlength="20" required></label>
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="agree"><input type="checkbox" name="agree" required><span>Я согласен(на) на обработку имени и номера телефона по <button type="button" data-legal="privacy">Политике конфиденциальности</button> и принимаю <button type="button" data-legal="form">правила формы</button></span></label>
-      <button class="btn" type="submit">Перезвоните мне</button>
-      <div class="msg" id="cbMsg" role="status" aria-live="polite"></div>
-      <small>Данные используются только для обратной связи по заказу.</small>
-    </form>
   </div>
   <div class="facts">
     <div class="fact"><span class="lbl">Заказ</span><p>минимум за 3 дня</p></div>
@@ -457,7 +445,6 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
   <div class="legal">
     <button data-legal="privacy">Политика конфиденциальности</button>
     <button data-legal="delivery">Доставка, оплата и возврат</button>
-    <button data-legal="form">Правила формы обратной связи</button>
     <button data-legal="terms">Условия сайта</button>
   </div>
   <div class="req">Продавец: Чинякова А. Д., самозанятая, ИНН 301706558076 · Москва · na-sladkoe@mail.ru · +7 993 350-62-98</div>
@@ -466,26 +453,25 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото"><button class="x" aria-label="Закрыть">&times;</button><button class="pv" aria-label="Назад">&#8249;</button><figure><img alt=""></figure><button class="nx" aria-label="Вперёд">&#8250;</button></div>
-<div class="lg" id="lg-privacy" role="dialog" aria-modal="true" aria-label="Политика конфиденциальности"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Политика конфиденциальности</h2><div class="up">Редакция от 18.11.2026</div>
+<div class="lg" id="lg-privacy" role="dialog" aria-modal="true" aria-label="Политика конфиденциальности"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Политика конфиденциальности</h2><div class="up">Редакция от 08.12.2026</div>
 <p>Эта политика объясняет, какие данные собирает сайт na-sladkoe.ru и что с ними происходит. Оператор персональных данных: Чинякова А. Д., самозанятая, ИНН 301706558076 (далее «Продавец»), email na-sladkoe@mail.ru.</p>
 <h3>Какие данные мы собираем</h3>
-<ul><li>Имя и номер телефона, которые ты сама указываешь в форме «Обратный звонок».</li><li>Данные, которые ты присылаешь в WhatsApp, Telegram или по почте (имя, адрес доставки, пожелания по торту).</li></ul>
-<p>Сайт не использует cookies, рекламные и аналитические счётчики и не просит регистрироваться.</p>
+<ul><li>Сам сайт данные не собирает: на нём нет форм, регистрации, cookies, рекламных и аналитических счётчиков.</li><li>Данные, которые ты присылаешь в WhatsApp, Telegram или по почте (имя, телефон, адрес доставки, пожелания по торту).</li></ul>
 <h3>Зачем</h3>
-<p>Только чтобы перезвонить, обсудить и посчитать заказ, согласовать дату и доставку. Не используем данные для рассылок без отдельного согласия и не продаём третьим лицам.</p>
+<p>Только чтобы ответить, обсудить и посчитать заказ, согласовать дату и доставку. Не используем данные для рассылок без отдельного согласия и не продаём третьим лицам.</p>
 <h3>Основание</h3>
-<p>Твоё согласие (галочка в форме) и необходимость исполнить заказ.</p>
+<p>Твоё согласие (ты сама пишешь и присылаешь данные) и необходимость исполнить заказ.</p>
 <h3>Кому передаются данные</h3>
-<ul><li>Сервис отправки форм FormSubmit передаёт заявку на почту Продавца (na-sladkoe@mail.ru, Mail.ru).</li><li>Сайт подгружает шрифты Google Fonts, поэтому твой IP-адрес может быть виден Google.</li><li>Курьерам: только имя, телефон и адрес, и только для доставки.</li></ul>
+<ul><li>Сайт подгружает шрифты Google Fonts, поэтому твой IP-адрес может быть виден Google.</li><li>Курьерам: только имя, телефон и адрес, и только для доставки.</li></ul>
 <h3>Сколько хранятся</h3>
 <p>До завершения заказа и до 12 месяцев после него (для гарантийных вопросов), затем удаляем. Раньше, если ты отзовёшь согласие.</p>
 <h3>Твои права</h3>
 <p>Можно узнать, какие данные у нас есть, исправить их, потребовать удаления или отозвать согласие. Напиши на na-sladkoe@mail.ru, ответим в течение 10 рабочих дней.</p>
 <h3>Безопасность</h3>
 <p>Данные хранятся в личной почте и телефоне Продавца, доступ только у Продавца.</p></div></div>
-<div class="lg" id="lg-delivery" role="dialog" aria-modal="true" aria-label="Доставка, оплата и возврат"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Доставка, оплата и возврат</h2><div class="up">Редакция от 18.11.2026</div>
+<div class="lg" id="lg-delivery" role="dialog" aria-modal="true" aria-label="Доставка, оплата и возврат"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Доставка, оплата и возврат</h2><div class="up">Редакция от 08.12.2026</div>
 <h3>Как сделать заказ</h3>
-<p>Напиши в WhatsApp или Telegram +7 993 350-62-98, оставь заявку в форме или позвони. Заказ принимается минимум за 3 дня до нужной даты. Если нужно срочнее, напиши, посмотрим по загрузке.</p>
+<p>Напиши в WhatsApp или Telegram +7 993 350-62-98 или позвони. Заказ принимается минимум за 3 дня до нужной даты. Если нужно срочнее, напиши, посмотрим по загрузке.</p>
 <h3>Оплата</h3>
 <ul><li>Предоплата 50% закрепляет дату и идёт на продукты. Оплата переводом на карту или по номеру телефона, реквизиты высылаю в чате.</li><li>Остаток оплачивается при получении торта.</li><li>Цена фиксируется после согласования начинки, веса и дизайна. Расчёт на сайте предварительный. Слово «от» означает, что точную сумму называю после обсуждения.</li></ul>
 <h3>Самовывоз</h3>
@@ -500,10 +486,7 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
 <p>Торт изготавливается по индивидуальному заказу, поэтому не подлежит обмену и возврату надлежащего качества. Если есть недостаток (вкус, качество, не соответствует согласованному), напиши в день получения с фото, предложим решение: переделка, частичный или полный возврат.</p>
 <h3>Аллергены</h3>
 <p>Состав и аллергены уточняй до заказа: в тортах могут быть глютен, яйца, молоко, орехи, а производство не исключает следов других аллергенов.</p></div></div>
-<div class="lg" id="lg-form" role="dialog" aria-modal="true" aria-label="Правила формы обратной связи"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Правила формы обратной связи</h2><div class="up">Редакция от 18.11.2026</div>
-<p>Форма «Обратный звонок» на сайте нужна, чтобы попросить перезвонить.</p>
-<ul><li>Вводи свои настоящие имя и телефон. Не отправляй чужие данные без согласия владельца.</li><li>Отправляя форму, ты соглашаешься на обработку имени и телефона по <button type="button" data-legal="privacy" style="text-decoration:underline">Политике конфиденциальности</button>.</li><li>Форма не оформляет заказ и не является офертой. Заказ считается принятым после подтверждения в переписке и предоплаты.</li><li>Перезваниваю в течение рабочего дня, обычно с 10 до 21. Если не дозвонюсь, напишу в WhatsApp или Telegram.</li><li>Не отправляй рекламу, оскорбления и вредоносные данные. Такие заявки удаляются.</li><li>Если не хочешь использовать форму, просто напиши в WhatsApp или Telegram.</li></ul></div></div>
-<div class="lg" id="lg-terms" role="dialog" aria-modal="true" aria-label="Условия использования сайта"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Условия использования сайта</h2><div class="up">Редакция от 18.11.2026</div>
+<div class="lg" id="lg-terms" role="dialog" aria-modal="true" aria-label="Условия использования сайта"><div class="doc"><button class="x" aria-label="Закрыть" data-close>&times;</button><h2>Условия использования сайта</h2><div class="up">Редакция от 08.12.2026</div>
 <p>Сайт na-sladkoe.ru принадлежит Чинякова А. Д., самозанятая, ИНН 301706558076 (далее «Продавец») и содержит информацию о тортах и капкейках на заказ.</p>
 <ul><li>Информация на сайте, включая цены и калькулятор, носит справочный характер и не является публичной офертой (ст. 437 ГК РФ). Окончательные условия называю при подтверждении заказа.</li><li>Фотографии показывают примеры работ. Каждый торт делается вручную, поэтому внешний вид готового торта может отличаться от фото.</li><li>Скидка 20% действует в период акции и не суммируется с другими акциями. Продавец вправе завершить акцию в любой момент без предварительного уведомления.</li><li>Тексты и фотографии сайта защищены авторским правом, использование без согласия не допускается.</li><li>Связь: na-sladkoe@mail.ru, +7 993 350-62-98.</li></ul></div></div>
 <script>
@@ -524,7 +507,7 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
       calc();
     });
   };
-  one('cFill'); one('cDec');
+  one('cFill'); one('cDec'); one('cSize');
   document.getElementById('cAdd').addEventListener('click',function(e){
     var t=e.target.closest('button'); if(!t) return;
     t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true'); calc();
@@ -532,9 +515,19 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
   var w=document.getElementById('cW'); w.addEventListener('input',calc);
   function val(id){var s=0;document.querySelectorAll('#'+id+' [aria-pressed=true]').forEach(function(x){s+=+x.dataset.v});return s}
   function calc(){
-    var kg=+w.value, total=kg*val('cFill')+val('cDec')+val('cAdd');
-    document.getElementById('cWv').textContent=String(kg).replace('.',',')+' кг';
-    document.getElementById('cG').textContent='на '+Math.round(kg/0.2)+'–'+Math.round(kg/0.15)+' гостей';
+    var size=document.querySelector('#cSize [aria-pressed=true]').dataset.v, fill=document.querySelector('#cFill [aria-pressed=true]');
+    var bento=size!=='cake', base;
+    document.getElementById('cWrow').hidden=bento; document.getElementById('cBento').hidden=!bento;
+    if(bento){
+      base=+fill.dataset[size];
+      document.getElementById('cBw').textContent=size==='s'?'≈500 г · Ø10 см':'≈800 г · Ø12 см';
+      document.getElementById('cBg').textContent=size==='s'?'на 2–3 человека':'на 4–5 человек';
+    } else {
+      var kg=+w.value; base=kg*val('cFill');
+      document.getElementById('cWv').textContent=String(kg).replace('.',',')+' кг';
+      document.getElementById('cG').textContent='на '+Math.round(kg/0.2)+'–'+Math.round(kg/0.15)+' гостей';
+    }
+    var total=base+val('cDec')+val('cAdd');
     var hard=document.querySelector('#cDec [data-v="1400"]').getAttribute('aria-pressed')==='true';
     document.getElementById('cSum').textContent=(hard?'от ':'')+fmt(total);
     document.getElementById('cPre').textContent='предоплата '+fmt(total/2);
@@ -564,31 +557,6 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
 })();
 
 (function(){
-  var f=document.getElementById('cb'); if(!f) return;
-  var msg=document.getElementById('cbMsg'), btn=f.querySelector('button[type=submit]'), ph=f.phone;
-  ph.addEventListener('input',function(){
-    var d=ph.value.replace(/\D/g,''); if(d[0]==='8') d='7'+d.slice(1); if(d && d[0]!=='7') d='7'+d; d=d.slice(0,11);
-    var o=''; if(d){ o='+7'; if(d.length>1) o+=' '+d.slice(1,4); if(d.length>4) o+=' '+d.slice(4,7); if(d.length>7) o+='-'+d.slice(7,9); if(d.length>9) o+='-'+d.slice(9,11); }
-    ph.value=o;
-  });
-  f.addEventListener('submit',function(e){
-    e.preventDefault(); msg.className='msg'; msg.textContent='';
-    if(f._honey.value) return;
-    var name=f.name.value.trim(), digits=ph.value.replace(/\D/g,'');
-    if(!name){ msg.className='msg err'; msg.textContent='Напиши, как тебя зовут'; f.name.focus(); return; }
-    if(digits.length<11){ msg.className='msg err'; msg.textContent='Проверь номер телефона'; ph.focus(); return; }
-    if(!f.agree.checked){ msg.className='msg err'; msg.textContent='Нужно согласие на обработку данных'; f.agree.focus(); return; }
-    btn.disabled=true; btn.textContent='Отправляю…';
-    fetch('https://formsubmit.co/ajax/na-sladkoe@mail.ru',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({name:name,phone:ph.value,_subject:'Обратный звонок с сайта na-sladkoe.ru',_template:'table',_captcha:'false'})})
-    .then(function(r){ return r.json().then(function(j){ if(!r.ok||j.success==='false'||j.success===false) throw new Error('x'); }); })
-    .then(function(){ msg.className='msg ok'; msg.textContent='Готово! Скоро перезвоню.'; f.reset(); })
-    .catch(function(){ msg.className='msg err'; msg.textContent='Не получилось отправить. Напиши в WhatsApp или Telegram, отвечу быстро.'; })
-    .then(function(){ btn.disabled=false; btn.textContent='Перезвоните мне'; });
-  });
-})();
-
-(function(){
   var open=null;
   function show(id){var el=document.getElementById('lg-'+id);if(!el)return;if(open)open.classList.remove('on');open=el;el.classList.add('on');document.body.style.overflow='hidden';el.scrollTop=0;try{history.replaceState(null,'','#'+id)}catch(e){}}
   function hide(){if(!open)return;open.classList.remove('on');open=null;document.body.style.overflow='';try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
@@ -597,6 +565,6 @@ footer .req{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
     if(e.target.closest('[data-close]')||(open&&e.target===open))hide();
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
-  var h=location.hash.replace('#','');if(['privacy','delivery','form','terms'].indexOf(h)>-1)show(h);
+  var h=location.hash.replace('#','');if(['privacy','delivery','terms'].indexOf(h)>-1)show(h);
 })();
 </script>
